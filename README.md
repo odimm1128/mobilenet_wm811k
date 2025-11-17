@@ -22,6 +22,7 @@ python train.py \
   --data-path data/LSWMD.pkl \
   --batch-size 128 \
   --num-workers 8 \
+  --val-fraction 0.1 \
   --max-epochs 15 \
   --devices 1 \
   --precision 32 \
@@ -31,6 +32,7 @@ python train.py \
 Key behavior:
 - Samples with labels like `none`, `[]`, or empty strings are dropped automatically for both training and inference.
 - Train/val/test sets follow the dataset’s `trianTestLabel` column; `val_fraction` is carved from the original "Training" subset.
+- Adjust hold-out size by passing `--val-fraction` (set to `0.0` to disable validation entirely).
 - The script prints the confusion matrix and scikit-learn classification report after `trainer.predict`.
 
 Checkpoints and logs go to `artifacts/`. Use `--freeze-backbone` to keep MobileNet features frozen for few-shot fine-tuning.

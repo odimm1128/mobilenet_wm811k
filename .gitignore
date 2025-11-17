@@ -1,0 +1,34 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Jupyter and VSCode
+.ipynb_checkpoints/
+.vscode/
+
+# Lightning / training artifacts
+artifacts/
+lightning_logs/
+
+# Checkpoints and weights
+*.ckpt
+*.pt
+*.pth
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Local scratch
+tmp/
+temp/
+*.log
+
+# dataset
+data/*.pkl
